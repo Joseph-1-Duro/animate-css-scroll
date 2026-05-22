@@ -1,0 +1,66 @@
+html {
+  font-size: 100%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  line-height: 1.1;
+}
+
+body {
+  padding: 1rem;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px
+}
+
+.header {
+  background-color: hsl(0, 0%, 10%);
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  margin-block-end: 5rem;
+}
+
+.header h1, .header p {
+  color: hsl(0, 0%, 100%);
+}
+
+.section {
+  display: grid;
+  gap: 10rem;
+  margin-bottom: 10rem;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.box {
+  --super-ease-out: cubic-bezier(0.15, 0.75, 0.35, 1);
+
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin-inline: auto;
+  background: hsl(45deg 100% 50%);
+  border-top: 10px solid hsl(35deg 100% 40%);
+  border-radius: 4px;
+
+  animation: spin var(--super-ease-out) 3s;
+  animation-timeline: view();
+}
+
+.footer {
+  margin-top: 12rem;
+}
